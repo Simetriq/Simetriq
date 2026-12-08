@@ -8,7 +8,8 @@
 
 ## 🏆 Highlights
 
-- 🥇 **1st place** — Hackatón ULTRA provincial 2026 (24 hours, Health category)
+- 🥇 **1st place** — [Formosa Hack 2026](https://www.instagram.com/p/Dd2GnGjGPJP/) (24-hour hackathon, Health category), team GrandTheftCoding
+- 🤝 **PIG - Evita** adopted through a [signed agreement](https://www.instagram.com/p/Df5bX0KGFXT/) between Instituto Politécnico Formosa and the Secretaría de Deportes y Recreación Comunitaria de Formosa (Nov 2026)
 - 🥉 **3rd place** — AI Lab «Misión: Código Formosa» 2026
 
 ---
