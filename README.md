@@ -17,7 +17,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **AnimaForge** *(private repo)* | Full web app to manage characters and sessions of a tabletop RPG: pure domain layer, REST API, offline mode with sync, auth with roles, unit + E2E tests and CI. | TypeScript · Next.js · NestJS · Prisma · PostgreSQL · Dexie · Jest · Playwright · GitHub Actions |
+| [**PIG - Evita — Juegos Evita Formosa**](https://github.com/ramirorn/pig-evita) | Team project: sports management platform for the Juegos Evita Formoseños, built for the Secretaría de Deportes y Recreación Comunitaria de Formosa. Registrations with a single roster per ID, automatic fixtures, results and standings, role-based access, audit log. 1,500+ tests. | TypeScript · NestJS · React · PostgreSQL · Redis · Docker |
 | [**Brújula — travel planning AI agent**](https://github.com/Simetriq/agent_adk_natanael_zigaran) | AI agent that checks the weather, converts currencies, searches the web and builds an itinerary. Four tools, 28 tests. | Python · Google ADK · LiteLLM · Ollama |
 | [**JS Pioners**](https://github.com/ramirorn/js-pioners) | Team project: platform that connects entrepreneurs with investors, with swipe-style discovery and an admin review panel. | Node.js · Express · MongoDB · JWT |
 | [**ElectroAhorro**](https://github.com/SantiagoAyala2118/Proyecto-ElectroAhorro) | Team project: app to help households track and reduce their electricity use. | Node.js · Express · Sequelize · MySQL · JWT |
@@ -36,7 +36,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
